@@ -1,0 +1,7 @@
+# DEFAULT ADMIN LOGIN
+  USERNAME: admin
+  PASSWORD: admin
+
+# DEFAULT USER LOGIN
+  USERNAME: user
+  PASSWORD: password
